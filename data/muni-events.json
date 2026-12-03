@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:59:31.636Z",
+ "updated": "2026-12-03T17:15:23.662Z",
  "source": "https://www.ramat-gan.muni.il/event-lobby",
  "events": [
   {
@@ -13,79 +13,37 @@
     "מבוגרים (60- 35)",
     "ילדים (4-11)"
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "time": "",
-   "locName": "דודו אנד דלי",
-   "address": "רחוב עוזיאל 129",
-   "x": -529.9,
-   "y": -506.1,
-   "approx": true,
+   "locName": "מרכז נהורה",
+   "address": "רחוב תרצה 19",
+   "x": 220,
+   "y": 88.8,
+   "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/hanukkah-2026/",
    "img": "https://www.ramat-gan.muni.il/media/m4bg0dfq/התאמות-לאתר-חנוכה-2026_342-220.jpg",
    "featured": true,
    "free": true
   },
   {
-   "id": "muni-eventsgrowing-in-a-digital-world",
-   "title": "לגדול בעולם דיגיטלי",
+   "id": "muni-eventsrg-eventsweb-site-event-121",
+   "title": "משחקי קופסא",
    "cat": "community",
    "anim": "community",
-   "muniCat": " סדנאות והרצאות",
+   "muniCat": "הקהילה הגאה",
    "audience": [
     "צעירים (18-35)",
     "מבוגרים (60- 35)"
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "time": "",
-   "locName": "אונליין",
-   "address": "",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/growing-in-a-digital-world/",
-   "img": "https://www.ramat-gan.muni.il/media/mikdbv3c/לאתר-לגדול-בעולם-דיגיטלי_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-4619",
-   "title": "נר לי? זר לי! - סדנת שזירת זרי ראש",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקומה השנייה: מרכז צעירים",
-   "audience": [
-    "צעירים (18-35)"
-   ],
-   "date": "2026-12-01",
-   "time": "",
-   "locName": "דודו אנד דלי",
-   "address": "רחוב עוזיאל 129",
-   "x": -529.9,
-   "y": -506.1,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4619/",
-   "img": "https://www.ramat-gan.muni.il/media/1pgpfpop/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventskindergarden-with-mom-and-dad-beit-lazarus",
-   "title": "גן עם אמאבא",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל הרך (0-3)"
-   ],
-   "date": "2026-12-01",
-   "time": "",
-   "locName": "בית לזרוס",
-   "address": "רחוב איינשטיין 16",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/kindergarden-with-mom-and-dad-beit-lazarus/",
-   "img": "https://www.ramat-gan.muni.il/media/w1up3fel/התאמות-לאתר_גן-עם-אמא-אבא-2025_342-220.jpg",
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1144.8,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-121/",
+   "img": "https://www.ramat-gan.muni.il/media/osodp41k/גריד-לקהילה-הגאה_התאמה-לאתר_342-22010.jpg",
    "featured": false,
    "free": true
   },
@@ -99,7 +57,7 @@
     "צעירים (18-35)",
     "מבוגרים (60- 35)"
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "time": "",
    "locName": "רחבי העיר",
    "address": "",
@@ -107,350 +65,6 @@
    "y": null,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-695/",
    "img": "https://www.ramat-gan.muni.il/media/wlykjlvg/גריד-לקהילה-הגאה_התאמה-לאתר_342-2203.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1437",
-   "title": "ספינינג גאות",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-01",
-   "time": "",
-   "locName": "רחוב ז'בוטינסקי ",
-   "address": "",
-   "x": -1086.2,
-   "y": 2011.2,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1437/",
-   "img": "https://www.ramat-gan.muni.il/media/eh5isgft/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsmeeting-at-the-museum",
-   "title": "נפגשות במוזיאון",
-   "cat": "sport",
-   "anim": "sport",
-   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-01",
-   "time": "",
-   "locName": "מוזיאון רמת גן לאמנות ישראלית",
-   "address": "רחוב אבא הלל סילבר 146",
-   "x": -730.3,
-   "y": 2614.9,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/meeting-at-the-museum/",
-   "img": "https://www.ramat-gan.muni.il/media/abvjluji/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventslectures-for-age-60-and-over",
-   "title": "הרצאות במועדונים לוותיקים",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "אזרחים ותיקים",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-01",
-   "time": "",
-   "locName": "מועדון אילנות",
-   "address": "רחוב האילנות 1 א'",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
-   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
-   "featured": false
-  },
-  {
-   "id": "muni-eventslighting-up-the-home",
-   "title": "להאיר את הבית",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": " סדנאות והרצאות",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "מועדון האם",
-   "address": "רחוב האם 2",
-   "x": 488.2,
-   "y": -1332.7,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/lighting-up-the-home/",
-   "img": "https://www.ramat-gan.muni.il/media/hrvfewsh/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-pport-workshop-for-bereaved-parents-from-the-iron-swords-war",
-   "title": "סדנת תמיכה להורים שכולים ממלחמת \"חרבות ברזל\"",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": " סדנאות והרצאות",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "הבית של מיכאל",
-   "address": "רחוב בן צבי 53 ",
-   "x": 51.9,
-   "y": -1406.2,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/support-workshop-for-bereaved-parents-from-the-iron-swords-war/",
-   "img": "https://www.ramat-gan.muni.il/media/fsjdhdmt/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-4623",
-   "title": "באנו חושך לגרש, דרינק ביד יש - סיור ברים לחנוכה",
-   "cat": "poi",
-   "anim": "landmark",
-   "muniCat": "הקומה השנייה: מרכז צעירים",
-   "audience": [
-    "צעירים (18-35)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "בר יין ופסטה",
-   "address": "רחוב ארלוזרוב 34",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4623/",
-   "img": "https://www.ramat-gan.muni.il/media/1pgpfpop/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-sfull-body-workouts-for-postpartum-women-at-harmonia-vatikim",
-   "title": "אימון פול בודי לנשים לאחר לידה עם התינוקות",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל הרך (0-3)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "הרמוניה",
-   "address": "רחוב המרגנית 10",
-   "x": -1278.5,
-   "y": 2553.9,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/full-body-workouts-for-postpartum-women-at-harmonia-vatikim/",
-   "img": "https://www.ramat-gan.muni.il/media/qtcf52cy/חדש-לאתר-אימוני-פול-בודי-לנשים-אחרי-לידה_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1174",
-   "title": "ספינינג",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "רחבי העיר",
-   "address": "",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1174/",
-   "img": "https://www.ramat-gan.muni.il/media/cwfnzwwg/התאמות-לאתר-ספינינג_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-123",
-   "title": "קשת מזהב",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1144.8,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-123/",
-   "img": "https://www.ramat-gan.muni.il/media/d0gd45ly/גריד-לקהילה-הגאה_התאמה-לאתר_342-22013.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1413",
-   "title": "יש לך אותך",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1144.8,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1413/",
-   "img": "https://www.ramat-gan.muni.il/media/mhvaetdj/התאמות-לאתר-יש-לך-אותך_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-849",
-   "title": "מבוא לנגרות",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "מייקרס יצירה עירונית",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "מייקרס",
-   "address": "רחוב מסובים 2",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-849/",
-   "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-329",
-   "title": "הסדנאות הפתוחות שלנו במסגרייה",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "מייקרס יצירה עירונית",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "מייקרס",
-   "address": "רחוב מסובים 2",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-329/",
-   "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsramtagani-youth-december-2026-events",
-   "title": "אירועי נוער רמתגני בחודש דצמבר 2026",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "נוער רמתגני בכיתות ז'-יב'",
-   "audience": [
-    "נוער (12-18)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "מרכז נהורה",
-   "address": "רחוב תרצה 19",
-   "x": 220,
-   "y": 88.8,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/ramtagani-youth-december-2026-events/",
-   "img": "https://www.ramat-gan.muni.il/media/kx5lbeap/220_342מובייל.jpg",
-   "featured": false
-  },
-  {
-   "id": "muni-eventsdocumentary-series-at-the-museum",
-   "title": "סדרת סרטי דוקו",
-   "cat": "culture",
-   "anim": "concert",
-   "muniCat": "סדרות",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-02",
-   "time": "",
-   "locName": "מוזיאון רמת גן לאמנות ישראלית",
-   "address": "רחוב אבא הלל סילבר 146",
-   "x": -730.3,
-   "y": 2614.9,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/documentary-series-at-the-museum/",
-   "img": "https://www.ramat-gan.muni.il/media/umdg1itg/סרטי-דוקו-במוזיאון-תרבות-ישראלית-התאמות_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1380",
-   "title": "מספר לסרט עם רון פוגל",
-   "cat": "culture",
-   "anim": "concert",
-   "muniCat": " סדנאות והרצאות",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-03",
-   "time": "",
-   "locName": "ספרייה מרכזית",
-   "address": "רחוב חיבת ציון 14",
-   "x": -466.1,
-   "y": 946,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1380/",
-   "img": "https://www.ramat-gan.muni.il/media/0aijgin0/לאתר-מספר-לסרט-חדש_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-events2026-rg-afternoon",
-   "title": "אחה\"צ ר\"גוע חודש דצמבר",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "ילדים (4-11)"
-   ],
-   "date": "2026-12-03",
-   "time": "",
-   "locName": "בית לזרוס",
-   "address": "רחוב איינשטיין 16",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/2026-rg-afternoon/",
-   "img": "https://www.ramat-gan.muni.il/media/ekmn3pb0/התאמות-לאתר-_אחצ-רגוע-דצמבר-2026_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -478,50 +92,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-121",
-   "title": "משחקי קופסא",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-03",
-   "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1144.8,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-121/",
-   "img": "https://www.ramat-gan.muni.il/media/osodp41k/גריד-לקהילה-הגאה_התאמה-לאתר_342-22010.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-563",
-   "title": "סדנת נגרות פתוחה",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "מייקרס יצירה עירונית",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-03",
-   "time": "",
-   "locName": "מייקרס",
-   "address": "רחוב מסובים 2",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-563/",
-   "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
    "id": "muni-eventsrg-eventsweb-site-event-4738",
    "title": "STREET BREAKDANCE PARTY לנוער",
    "cat": "community",
@@ -543,6 +113,27 @@
    "free": true
   },
   {
+   "id": "muni-eventsramtagani-youth-december-2026-events",
+   "title": "אירועי נוער רמתגני בחודש דצמבר 2026",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "נוער רמתגני בכיתות ז'-יב'",
+   "audience": [
+    "נוער (12-18)"
+   ],
+   "date": "2026-12-03",
+   "time": "",
+   "locName": "מרכז נהורה",
+   "address": "רחוב תרצה 19",
+   "x": 220,
+   "y": 88.8,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/ramtagani-youth-december-2026-events/",
+   "img": "https://www.ramat-gan.muni.il/media/kx5lbeap/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsdisability-awareness-month-2026",
    "title": "חודש המודעות לשיוויון זכויות לאנשים עם מוגבלות 2026",
    "cat": "community",
@@ -553,17 +144,16 @@
     "מבוגרים (60- 35)",
     "לכל המשפחה"
    ],
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "time": "",
-   "locName": "תיאטרון ראסל",
-   "address": "רחוב מנדל מתיתיהו 11",
-   "x": 608.5,
-   "y": -243.5,
+   "locName": "הפארק הלאומי",
+   "address": "רחוב אחד העם 3",
+   "x": -359.3,
+   "y": -2368,
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/disability-awareness-month-2026/",
    "img": "https://www.ramat-gan.muni.il/media/sendrs5u/התאמה-לאתר_342-220.jpg",
-   "featured": false,
-   "free": true
+   "featured": true
   },
   {
    "id": "muni-eventsmbe-rg-eventsweb-site-event-24933",
@@ -584,6 +174,48 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24933/",
    "img": "https://www.ramat-gan.muni.il/media/yprhv2kr/התאמות-סדנת-ציור_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsshabat-kehila-51226",
+   "title": "חנוכה - שבת משפחה קהילה",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "חנוכה ברמת גן",
+   "audience": [
+    "הגיל הרך (0-3)",
+    "ילדים (4-11)"
+   ],
+   "date": "2026-12-05",
+   "time": "",
+   "locName": "בית ספר ויצמן",
+   "address": "רחוב מנדס 55",
+   "x": 2199.8,
+   "y": -1754.4,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/shabat-kehila-51226/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-events2026-rg-afternoon",
+   "title": "אחה\"צ ר\"גוע חודש דצמבר",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "ילדים (4-11)"
+   ],
+   "date": "2026-12-06",
+   "time": "",
+   "locName": "בית ספר נבון",
+   "address": "רחוב סרן מילר 5",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/2026-rg-afternoon/",
+   "img": "https://www.ramat-gan.muni.il/media/ekmn3pb0/התאמות-לאתר-_אחצ-רגוע-דצמבר-2026_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -611,6 +243,27 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-24934",
+   "title": "\"Семейный квест \"Спасение Хануки",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-06",
+   "time": "",
+   "locName": "רחבי העיר",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24934/",
+   "img": "https://www.ramat-gan.muni.il/media/5b0dchyy/לאתר-קווסט-משחק-משימות-לחנוכה_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventssinger-aviad-show",
    "title": "מופע שירה עם הזמר אביעד",
    "cat": "sport",
@@ -633,47 +286,88 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-24934",
-   "title": "\"Семейный квест \"Спасение Хануки",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-06",
-   "time": "",
-   "locName": "רחבי העיר",
-   "address": "",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24934/",
-   "img": "https://www.ramat-gan.muni.il/media/5b0dchyy/לאתר-קווסט-משחק-משימות-לחנוכה_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-4624",
-   "title": "לא למאכל- סדנת קינוחי נרות למשרתי.ות המילואים",
+   "id": "muni-eventsrg-eventsweb-site-event-4625",
+   "title": "חכם חנוכה - טריוויה מדליקה לחנוכה",
    "cat": "community",
    "anim": "community",
    "muniCat": "הקומה השנייה: מרכז צעירים",
    "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
+    "צעירים (18-35)"
    ],
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "time": "",
    "locName": "מרכז הצעירים - הקומה השנייה",
    "address": "רחוב הרא\"ה 9",
    "x": -957.7,
    "y": 1462.2,
    "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4624/",
-   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4625/",
+   "img": "https://www.ramat-gan.muni.il/media/1pgpfpop/220_342מובייל.jpg",
    "featured": false,
    "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1246",
+   "title": "שעות סיפור ברשת ספריות רמת-גן - דצמבר 2026",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "שעת סיפור",
+   "audience": [
+    "ילדים (4-11)"
+   ],
+   "date": "2026-12-06",
+   "time": "",
+   "locName": "ספריית בית רוזן",
+   "address": "רחוב ביאליק 89",
+   "x": -1698.6,
+   "y": 1733.5,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1246/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-563",
+   "title": "סדנת נגרות פתוחה",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "מייקרס יצירה עירונית",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-06",
+   "time": "",
+   "locName": "מייקרס",
+   "address": "רחוב מסובים 2",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-563/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventslectures-for-age-60-and-over",
+   "title": "הרצאות במועדונים לוותיקים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "אזרחים ותיקים",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-06",
+   "time": "",
+   "locName": "עוזיאל - מועדון לאזרחים ותיקים",
+   "address": "רחוב עוזיאל 49",
+   "x": -341.7,
+   "y": 477.9,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
+   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
+   "featured": false
   },
   {
    "id": "muni-eventsrg-eventsweb-site-event-4729",
@@ -698,6 +392,28 @@
    "free": true
   },
   {
+   "id": "muni-eventsmaternity-club",
+   "title": "מועדון יולדות  - מרחב לאמהות לאחר לידה - חודש דצמבר",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-07",
+   "time": "",
+   "locName": "מרכז הרמוניה - רמת שקמה",
+   "address": "רחוב שמעוני 8",
+   "x": -790.8,
+   "y": -2175.8,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/maternity-club/",
+   "img": "https://www.ramat-gan.muni.il/media/gxqbx3fc/התאמה-לאתר-מועדון-יולדות-החל-מ-1910_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsmbe-rg-eventsweb-site-event-7822-lantern-tour",
    "title": "חנוכה בבית קריניצי - \"גבורות ונפלאות\" סיור עששיות",
    "cat": "poi",
@@ -716,6 +432,50 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-7822-lantern-tour/",
    "img": "https://www.ramat-gan.muni.il/media/1bmorpk4/לאתר-בית-קריניצי_342-2202.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-24941",
+   "title": "Экскурсия в музей \"Первый Дом\" и музею Эли Коэна в Герцлии",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-07",
+   "time": "",
+   "locName": "רחוב ז'בוטינסקי ",
+   "address": "",
+   "x": -1086.2,
+   "y": 2011.2,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24941/",
+   "img": "https://www.ramat-gan.muni.il/media/brxd4fjs/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-24951",
+   "title": "\"Детская экскурсия: “По следам ханукальных огней",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "ילדים (4-11)"
+   ],
+   "date": "2026-12-07",
+   "time": "",
+   "locName": "רחבי העיר",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24951/",
+   "img": "https://www.ramat-gan.muni.il/media/u4lpaxjw/לאתר-סיור-חנוכה-נווה-צדק-עלייה-וקליטה_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -743,68 +503,24 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-24951",
-   "title": "\"Детская экскурсия: “По следам ханукальных огней",
+   "id": "muni-eventsrg-eventsweb-site-event-4624",
+   "title": "לא למאכל- סדנת קינוחי נרות למשרתי.ות המילואים",
    "cat": "community",
    "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "ילדים (4-11)"
-   ],
-   "date": "2026-12-07",
-   "time": "",
-   "locName": "רחבי העיר",
-   "address": "",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24951/",
-   "img": "https://www.ramat-gan.muni.il/media/u4lpaxjw/לאתר-סיור-חנוכה-נווה-צדק-עלייה-וקליטה_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-24941",
-   "title": "Экскурсия в музей \"Первый Дом\" и музею Эли Коэна в Герцлии",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
+   "muniCat": "הקומה השנייה: מרכז צעירים",
    "audience": [
     "צעירים (18-35)",
     "מבוגרים (60- 35)"
    ],
    "date": "2026-12-07",
    "time": "",
-   "locName": "רחוב ז'בוטינסקי ",
-   "address": "",
-   "x": -1086.2,
-   "y": 2011.2,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24941/",
-   "img": "https://www.ramat-gan.muni.il/media/brxd4fjs/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-22623",
-   "title": "הצגת הילדים \"האור של קיפודי\"",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "ילדים (4-11)",
-    "לכל המשפחה"
-   ],
-   "date": "2026-12-08",
-   "time": "",
-   "locName": "תיאטרון ראסל",
-   "address": "רחוב מנדל מתיתיהו 11",
-   "x": 608.5,
-   "y": -243.5,
+   "locName": "מרכז הצעירים - הקומה השנייה",
+   "address": "רחוב הרא\"ה 9",
+   "x": -957.7,
+   "y": 1462.2,
    "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-22623/",
-   "img": "https://www.ramat-gan.muni.il/media/u31e5x51/התאמות-לאתר-האור-של-קיפודי_342-220.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4624/",
+   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -850,6 +566,28 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1468/",
    "img": "https://www.ramat-gan.muni.il/media/yk2lyxwb/התאמה-לאתר_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-22623",
+   "title": "הצגת הילדים \"האור של קיפודי\"",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "ילדים (4-11)",
+    "לכל המשפחה"
+   ],
+   "date": "2026-12-08",
+   "time": "",
+   "locName": "תיאטרון ראסל",
+   "address": "רחוב מנדל מתיתיהו 11",
+   "x": 608.5,
+   "y": -243.5,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-22623/",
+   "img": "https://www.ramat-gan.muni.il/media/u31e5x51/התאמות-לאתר-האור-של-קיפודי_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -942,6 +680,49 @@
    "free": true
   },
   {
+   "id": "muni-eventsmeeting-at-the-museum",
+   "title": "נפגשות במוזיאון",
+   "cat": "sport",
+   "anim": "sport",
+   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-08",
+   "time": "",
+   "locName": "מוזיאון רמת גן לאמנות ישראלית",
+   "address": "רחוב אבא הלל סילבר 146",
+   "x": -730.3,
+   "y": 2614.9,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/meeting-at-the-museum/",
+   "img": "https://www.ramat-gan.muni.il/media/abvjluji/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-4627",
+   "title": "נס פך השמן במטבח – סדנת טיגון ואפייה לחנוכה",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקומה השנייה: מרכז צעירים",
+   "audience": [
+    "צעירים (18-35)"
+   ],
+   "date": "2026-12-08",
+   "time": "",
+   "locName": "מרכז הצעירים - הקומה השנייה",
+   "address": "רחוב הרא\"ה 9",
+   "x": -957.7,
+   "y": 1462.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4627/",
+   "img": "https://www.ramat-gan.muni.il/media/1pgpfpop/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsmagic-on-the-boulevard",
    "title": "קסם בשדרה",
    "cat": "community",
@@ -1009,6 +790,28 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-24950",
+   "title": "Ханукальная экскурсия в Бней-Брак",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-09",
+   "time": "",
+   "locName": "בני ברק",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24950/",
+   "img": "https://www.ramat-gan.muni.il/media/mf0l2m0o/לאתר-סיור-חנוכה-לבוגרים-912-עלייה-וקליטה_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsrg-eventsweb-site-event-1103",
    "title": "קרמיקה - אובניים",
    "cat": "community",
@@ -1030,11 +833,11 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-24950",
-   "title": "Ханукальная экскурсия в Бней-Брак",
+   "id": "muni-eventsrg-eventsweb-site-event-329",
+   "title": "הסדנאות הפתוחות שלנו במסגרייה",
    "cat": "community",
    "anim": "community",
-   "muniCat": "עליה וקליטה",
+   "muniCat": "מייקרס יצירה עירונית",
    "audience": [
     "צעירים (18-35)",
     "מבוגרים (60- 35)",
@@ -1042,12 +845,34 @@
    ],
    "date": "2026-12-09",
    "time": "",
-   "locName": "בני ברק",
-   "address": "",
+   "locName": "מייקרס",
+   "address": "רחוב מסובים 2",
    "x": null,
    "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-24950/",
-   "img": "https://www.ramat-gan.muni.il/media/mf0l2m0o/לאתר-סיור-חנוכה-לבוגרים-912-עלייה-וקליטה_342-220.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-329/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsfirst-aid-course-babies-and-kids-2026",
+   "title": "קורסי החייאה ועזרה ראשונה לתינוקות וילדים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "בריאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-09",
+   "time": "",
+   "locName": "הרמוניה",
+   "address": "רחוב המרגנית 10",
+   "x": -1278.5,
+   "y": 2553.9,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/first-aid-course-babies-and-kids-2026/",
+   "img": null,
    "featured": false,
    "free": true
   },
@@ -1095,24 +920,25 @@
    "featured": false
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-1040",
-   "title": "סדנת קרמיקה - טכניקות בסיסיות",
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25137",
+   "title": "Ханукальный мастер-класс для детей",
    "cat": "community",
    "anim": "community",
-   "muniCat": "מייקרס יצירה עירונית",
+   "muniCat": "עליה וקליטה",
    "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
+    "ילדים (4-11)",
+    "לכל המשפחה",
+    "צעירים (18-35)"
    ],
    "date": "2026-12-10",
    "time": "",
-   "locName": "מייקרס",
-   "address": "רחוב מסובים 2",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1040/",
-   "img": null,
+   "locName": "המרכז העירוני לעולים חדשים",
+   "address": "רחוב קריניצי 13",
+   "x": -1022,
+   "y": 939.8,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25137/",
+   "img": "https://www.ramat-gan.muni.il/media/0jpchiht/לאתר-סדנת-ילדים-חנוכה-עלייה-וקליטה_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -1139,48 +965,25 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25137",
-   "title": "Ханукальный мастер-класс для детей",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "ילדים (4-11)",
-    "לכל המשפחה",
-    "צעירים (18-35)"
-   ],
-   "date": "2026-12-10",
-   "time": "",
-   "locName": "המרכז העירוני לעולים חדשים",
-   "address": "רחוב קריניצי 13",
-   "x": -1022,
-   "y": 939.8,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25137/",
-   "img": "https://www.ramat-gan.muni.il/media/0jpchiht/לאתר-סדנת-ילדים-חנוכה-עלייה-וקליטה_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-4631",
-   "title": "סדנת סאונדהילינג",
-   "cat": "community",
-   "anim": "community",
+   "id": "muni-eventsrg-eventsweb-site-event-1380",
+   "title": "מספר לסרט עם רון פוגל",
+   "cat": "culture",
+   "anim": "concert",
    "muniCat": " סדנאות והרצאות",
    "audience": [
     "צעירים (18-35)",
     "מבוגרים (60- 35)",
     "הגיל השלישי (60+)"
    ],
-   "date": "2026-12-13",
+   "date": "2026-12-10",
    "time": "",
-   "locName": "בית יד לבנים",
-   "address": "רחוב מעלה הבנים 30",
-   "x": -586.8,
-   "y": 731.7,
+   "locName": "ספרייה מרכזית",
+   "address": "רחוב חיבת ציון 14",
+   "x": -466.1,
+   "y": 946,
    "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4631/",
-   "img": "https://www.ramat-gan.muni.il/media/iqtbqajp/לאתר-סדנת-סאונדהילינג_342-220.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1380/",
+   "img": "https://www.ramat-gan.muni.il/media/0aijgin0/לאתר-מספר-לסרט-חדש_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -1270,6 +1073,50 @@
    "free": true
   },
   {
+   "id": "muni-eventsrg-eventsweb-site-event-4631",
+   "title": "סדנת סאונדהילינג",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": " סדנאות והרצאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-13",
+   "time": "",
+   "locName": "בית יד לבנים",
+   "address": "רחוב מעלה הבנים 30",
+   "x": -586.8,
+   "y": 731.7,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4631/",
+   "img": "https://www.ramat-gan.muni.il/media/iqtbqajp/לאתר-סדנת-סאונדהילינג_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventswhen-the-earth-awakens",
+   "title": "כשהאדמה מתעוררת - מפגש עם נבטים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": " סדנאות והרצאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-13",
+   "time": "",
+   "locName": "גן האקליפטוס",
+   "address": "רחוב יהלום 1",
+   "x": 468.1,
+   "y": -3030.8,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/when-the-earth-awakens/",
+   "img": "https://www.ramat-gan.muni.il/media/tmtfvq1f/220_342מובייל.jpg",
+   "featured": false
+  },
+  {
    "id": "muni-eventsrg-eventsweb-site-event-798",
    "title": "קבוצת טניס גאה Sunflowers Tennis Group",
    "cat": "community",
@@ -1291,23 +1138,45 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-4217",
-   "title": "ליצוק רגע לעצמנו - סדנת בטון פולימרי למילואימניקים.ות ובני זוגם.ן",
+   "id": "muni-eventsrg-eventsweb-site-event-1386",
+   "title": "בינינו",
    "cat": "community",
    "anim": "community",
-   "muniCat": "הקומה השנייה: מרכז צעירים",
+   "muniCat": "הקהילה הגאה",
    "audience": [
-    "צעירים (18-35)"
+    "מבוגרים (60- 35)"
    ],
    "date": "2026-12-15",
    "time": "",
-   "locName": "מרכז הצעירים - הקומה השנייה",
-   "address": "רחוב הרא\"ה 9",
-   "x": -957.7,
-   "y": 1462.2,
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1144.8,
+   "y": 1361.2,
    "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4217/",
-   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1386/",
+   "img": "https://www.ramat-gan.muni.il/media/0bmarfot/לאתר-בינינו-קבוצת-גברים_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1437",
+   "title": "ספינינג גאות",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-15",
+   "time": "",
+   "locName": "רחוב ז'בוטינסקי ",
+   "address": "",
+   "x": -1086.2,
+   "y": 2011.2,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1437/",
+   "img": "https://www.ramat-gan.muni.il/media/eh5isgft/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -1357,23 +1226,152 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-1386",
-   "title": "בינינו",
+   "id": "muni-eventsrg-eventsweb-site-event-4217",
+   "title": "ליצוק רגע לעצמנו - סדנת בטון פולימרי למילואימניקים.ות ובני זוגם.ן",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקומה השנייה: מרכז צעירים",
+   "audience": [
+    "צעירים (18-35)"
+   ],
+   "date": "2026-12-15",
+   "time": "",
+   "locName": "מרכז הצעירים - הקומה השנייה",
+   "address": "רחוב הרא\"ה 9",
+   "x": -957.7,
+   "y": 1462.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4217/",
+   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1174",
+   "title": "ספינינג",
    "cat": "community",
    "anim": "community",
    "muniCat": "הקהילה הגאה",
    "audience": [
+    "צעירים (18-35)",
     "מבוגרים (60- 35)"
    ],
-   "date": "2026-12-15",
+   "date": "2026-12-16",
+   "time": "",
+   "locName": "רחבי העיר",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1174/",
+   "img": "https://www.ramat-gan.muni.il/media/cwfnzwwg/התאמות-לאתר-ספינינג_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-123",
+   "title": "קשת מזהב",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-16",
    "time": "",
    "locName": "המרכז הגאה",
    "address": "רחוב ביאליק 42",
    "x": -1144.8,
    "y": 1361.2,
    "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1386/",
-   "img": "https://www.ramat-gan.muni.il/media/0bmarfot/לאתר-בינינו-קבוצת-גברים_342-220.jpg",
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-123/",
+   "img": "https://www.ramat-gan.muni.il/media/d0gd45ly/גריד-לקהילה-הגאה_התאמה-לאתר_342-22013.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1413",
+   "title": "יש לך אותך",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-16",
+   "time": "",
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1144.8,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1413/",
+   "img": "https://www.ramat-gan.muni.il/media/mhvaetdj/התאמות-לאתר-יש-לך-אותך_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-23768",
+   "title": "אסלי בראסל 2 - סגיב כהן מארח את אודי צברי בהופעה חיה",
+   "cat": "sport",
+   "anim": "sport",
+   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-17",
+   "time": "",
+   "locName": "תיאטרון ראסל",
+   "address": "רחוב מנדל מתיתיהו 11",
+   "x": 608.5,
+   "y": -243.5,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-23768/",
+   "img": "https://www.ramat-gan.muni.il/media/ssnbkovm/אסלי-בראסל2-התאמות-לאתר_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1040",
+   "title": "סדנת קרמיקה - טכניקות בסיסיות",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "מייקרס יצירה עירונית",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2026-12-17",
+   "time": "",
+   "locName": "מייקרס",
+   "address": "רחוב מסובים 2",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1040/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25055",
+   "title": "קפה שיר סיפור - הרצאה מזמרת",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "אזרחים ותיקים",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-17",
+   "time": "",
+   "locName": "מרכז קהילה ותרבות רמת יצחק",
+   "address": "רחוב שד' ירושלים 38",
+   "x": -379.8,
+   "y": 448.4,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25055/",
+   "img": "https://www.ramat-gan.muni.il/media/cqunrhvd/לאתר-הרצאה-מזמרת_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -1416,6 +1414,29 @@
    "y": null,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-305/",
    "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-4743",
+   "title": "העולם המופלא של צמחי הבית",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": " סדנאות והרצאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-18",
+   "time": "",
+   "locName": "המשתלה החברתית",
+   "address": "סוף שדרות הצבי (אחרי הספארי והחווה החקלאית)",
+   "x": -2318.8,
+   "y": 1197.5,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4743/",
+   "img": "https://www.ramat-gan.muni.il/media/ourixpb3/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -1529,27 +1550,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-4218",
-   "title": "ביחד זה עובד יותר טוב - סדנת ODT חווייתית לזוגות מילואים",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקומה השנייה: מרכז צעירים",
-   "audience": [
-    "צעירים (18-35)"
-   ],
-   "date": "2026-12-25",
-   "time": "",
-   "locName": "מרכז קהילתי רמת שקמה",
-   "address": "רחוב שלם 32",
-   "x": -1097.7,
-   "y": -2289.1,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4218/",
-   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
    "id": "muni-eventsrg-eventsweb-site-event-1136",
    "title": "סדנת Vogue New Way",
    "cat": "community",
@@ -1568,6 +1568,27 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1136/",
    "img": "https://www.ramat-gan.muni.il/media/gyrntuh2/התאמות-אירועי-אוקטובר-_2026_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-4218",
+   "title": "ביחד זה עובד יותר טוב - סדנת ODT חווייתית לזוגות מילואים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקומה השנייה: מרכז צעירים",
+   "audience": [
+    "צעירים (18-35)"
+   ],
+   "date": "2026-12-25",
+   "time": "",
+   "locName": "מרכז קהילתי רמת שקמה",
+   "address": "רחוב שלם 32",
+   "x": -1097.7,
+   "y": -2289.1,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4218/",
+   "img": "https://www.ramat-gan.muni.il/media/b4mmgyju/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -1616,6 +1637,29 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25095",
+   "title": "Торжественная встреча Нового года",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-27",
+   "time": "",
+   "locName": "אולמי \"דימול\"",
+   "address": "רחוב ז'בוטינסקי 1",
+   "x": -1919.5,
+   "y": 1385.9,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25095/",
+   "img": "https://www.ramat-gan.muni.il/media/lrygf5iu/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsrg-eventsweb-site-event-409",
    "title": "קורס תפירה למתקדמים-יצירה ותיקונים",
    "cat": "community",
@@ -1633,6 +1677,29 @@
    "y": null,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-409/",
    "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25198",
+   "title": "חוגגים שנה אזרחית חדשה / Новый год в Рамат Гане",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "ילדים (4-11)",
+    "נוער (12-18)",
+    "לכל המשפחה"
+   ],
+   "date": "2026-12-30",
+   "time": "",
+   "locName": "בית האזרח",
+   "address": "רחוב ביאליק 42",
+   "x": -1144.8,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25198/",
+   "img": "https://www.ramat-gan.muni.il/media/e4ph4ygy/220_342מובייל.jpg",
    "featured": false,
    "free": true
   }
