@@ -1,134 +1,7 @@
 {
- "updated": "2026-12-28T11:19:46.852Z",
+ "updated": "2026-12-28T22:22:53.026Z",
  "source": "https://www.ramat-gan.muni.il/event-lobby",
  "events": [
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1392",
-   "title": "סדנת לימודי תפירה",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "מייקרס יצירה עירונית",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "מייקרס",
-   "address": "רחוב מסובים 2",
-   "x": 1710,
-   "y": -3747.9,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1392/",
-   "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-798",
-   "title": "קבוצת טניס גאה Sunflowers Tennis Group",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "רחבי העיר",
-   "address": "",
-   "x": null,
-   "y": null,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-798/",
-   "img": "https://www.ramat-gan.muni.il/media/nvjjws3b/גריד-לקהילה-הגאה_התאמה-לאתר_342-2206.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1181",
-   "title": "טרנספייס",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1146.3,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1181/",
-   "img": "https://www.ramat-gan.muni.il/media/0owlj5gz/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1246",
-   "title": "שעות סיפור ברשת ספריות רמת-גן - דצמבר 2026",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "שעת סיפור",
-   "audience": [
-    "ילדים (4-11)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "ספריית רמת עמידר",
-   "address": "רחוב מנדל מתיתיהו 11 בבית ראסל",
-   "x": 607,
-   "y": -243.5,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1246/",
-   "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsramtagani-youth-december-2026-events",
-   "title": "אירועי נוער רמתגני בחודש דצמבר 2026",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "נוער רמתגני בכיתות ז'-יב'",
-   "audience": [
-    "נוער (12-18)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "מרכז נהורה",
-   "address": "רחוב תרצה 19",
-   "x": 218.5,
-   "y": 88.8,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/ramtagani-youth-december-2026-events/",
-   "img": "https://www.ramat-gan.muni.il/media/kx5lbeap/220_342מובייל.jpg",
-   "featured": false
-  },
-  {
-   "id": "muni-eventslectures-for-age-60-and-over",
-   "title": "הרצאות במועדונים לוותיקים",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "אזרחים ותיקים",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-28",
-   "time": "",
-   "locName": "מועדון שקמה",
-   "address": "רחוב עזריאל 24",
-   "x": -660.7,
-   "y": -2176,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
-   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
-   "featured": false
-  },
   {
    "id": "muni-eventsrg-eventsweb-site-event-4910",
    "title": "סיורים קולינריים - בין ורשה לבגדד",
@@ -149,6 +22,28 @@
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4910/",
    "img": "https://www.ramat-gan.muni.il/media/trrop0g5/לאתר-סיור-קולינרי-לתושבים_342-220.jpg",
    "featured": true,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-4878",
+   "title": "מפגש עם הסופרת מאירה ברנע גולדברג",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "ילדים (4-11)",
+    "נוער (12-18)"
+   ],
+   "date": "2026-12-29",
+   "time": "",
+   "locName": "אשכול פיס למדעים",
+   "address": "רחוב רוקח 118",
+   "x": -1095.2,
+   "y": 2832.4,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4878/",
+   "img": "https://www.ramat-gan.muni.il/media/nhaoccnt/לאתר-מפגש-עם-הסופרת-מאירה-ברנע-גולדברג_342-220.jpg",
+   "featured": false,
    "free": true
   },
   {
@@ -262,26 +157,65 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-4878",
-   "title": "מפגש עם הסופרת מאירה ברנע גולדברג",
+   "id": "muni-eventsrg-eventsweb-site-event-1246",
+   "title": "שעות סיפור ברשת ספריות רמת-גן - דצמבר 2026",
    "cat": "community",
    "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "muniCat": "שעת סיפור",
    "audience": [
-    "ילדים (4-11)",
+    "ילדים (4-11)"
+   ],
+   "date": "2026-12-29",
+   "time": "",
+   "locName": "ספריית בית לזרוס",
+   "address": "רחוב אינשטיין 16 במתנ\"ס",
+   "x": -52.2,
+   "y": -855,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1246/",
+   "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsramtagani-youth-december-2026-events",
+   "title": "אירועי נוער רמתגני בחודש דצמבר 2026",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "נוער רמתגני בכיתות ז'-יב'",
+   "audience": [
     "נוער (12-18)"
    ],
    "date": "2026-12-29",
    "time": "",
-   "locName": "אשכול פיס למדעים",
-   "address": "רחוב רוקח 118",
-   "x": -1095.2,
-   "y": 2832.4,
+   "locName": "מרכז נהורה",
+   "address": "רחוב תרצה 19",
+   "x": 218.5,
+   "y": 88.8,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/ramtagani-youth-december-2026-events/",
+   "img": "https://www.ramat-gan.muni.il/media/kx5lbeap/220_342מובייל.jpg",
+   "featured": false
+  },
+  {
+   "id": "muni-eventslectures-for-age-60-and-over",
+   "title": "הרצאות במועדונים לוותיקים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "אזרחים ותיקים",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2026-12-29",
+   "time": "",
+   "locName": "עוזיאל - מועדון לאזרחים ותיקים",
+   "address": "רחוב עוזיאל 49",
+   "x": -339.9,
+   "y": 483.4,
    "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4878/",
-   "img": "https://www.ramat-gan.muni.il/media/nhaoccnt/לאתר-מפגש-עם-הסופרת-מאירה-ברנע-גולדברג_342-220.jpg",
-   "featured": false,
-   "free": true
+   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
+   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
+   "featured": false
   },
   {
    "id": "muni-eventsrg-eventsweb-site-event-329",
@@ -739,8 +673,8 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-1386",
-   "title": "בינינו",
+   "id": "muni-eventsrg-eventsweb-site-event-798",
+   "title": "קבוצת טניס גאה Sunflowers Tennis Group",
    "cat": "community",
    "anim": "community",
    "muniCat": "הקהילה הגאה",
@@ -748,15 +682,14 @@
     "צעירים (18-35)",
     "מבוגרים (60- 35)"
    ],
-   "date": "2027-01-05",
+   "date": "2027-01-04",
    "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1146.3,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1386/",
-   "img": "https://www.ramat-gan.muni.il/media/0bmarfot/לאתר-בינינו-קבוצת-גברים_342-220.jpg",
+   "locName": "רחבי העיר",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-798/",
+   "img": "https://www.ramat-gan.muni.il/media/nvjjws3b/גריד-לקהילה-הגאה_התאמה-לאתר_342-2206.jpg",
    "featured": false,
    "free": true
   },
@@ -780,6 +713,28 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/kindergarden-with-mom-and-dad-beit-lazarus/",
    "img": "https://www.ramat-gan.muni.il/media/2cnjeuc5/התאמות-לאתר_גן-עם-אמא-אבא-2027_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1386",
+   "title": "בינינו",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-05",
+   "time": "",
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1146.3,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1386/",
+   "img": "https://www.ramat-gan.muni.il/media/0bmarfot/לאתר-בינינו-קבוצת-גברים_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -954,6 +909,28 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4811/",
    "img": "https://www.ramat-gan.muni.il/media/1pgpfpop/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-1181",
+   "title": "טרנספייס",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-11",
+   "time": "",
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1146.3,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1181/",
+   "img": "https://www.ramat-gan.muni.il/media/0owlj5gz/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
