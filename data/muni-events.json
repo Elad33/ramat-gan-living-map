@@ -1,29 +1,7 @@
 {
- "updated": "2026-12-30T21:18:13.430Z",
+ "updated": "2026-12-31T06:11:38.408Z",
  "source": "https://www.ramat-gan.muni.il/event-lobby",
  "events": [
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25198",
-   "title": "חוגגים שנה אזרחית חדשה / Новый год в Рамат Гане",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "ילדים (4-11)",
-    "לכל המשפחה"
-   ],
-   "date": "2026-12-30",
-   "time": "",
-   "locName": "בית האזרח",
-   "address": "רחוב ביאליק 42",
-   "x": -1146.3,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25198/",
-   "img": "https://www.ramat-gan.muni.il/media/e4ph4ygy/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
   {
    "id": "muni-eventsnew-years-eve-2026-at-the-bursa-complex",
    "title": "סילבסטר ב\"שר המשקאות\"",
@@ -285,29 +263,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25193",
-   "title": "\"Творческая мастерская: \"Я так вижу",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "נוער (12-18)",
-    "ילדים (4-11)",
-    "צעירים (18-35)"
-   ],
-   "date": "2027-01-03",
-   "time": "",
-   "locName": "המרכז העירוני לעולים חדשים",
-   "address": "רחוב קריניצי 13",
-   "x": -1023.4,
-   "y": 939.8,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25193/",
-   "img": "https://www.ramat-gan.muni.il/media/merlp5sx/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
    "id": "muni-eventsrg-eventsweb-site-event-4810",
    "title": "צו 8 להורות – חוזרים הביתה, מתחברים מחדש",
    "cat": "community",
@@ -412,6 +367,29 @@
    "link": "https://www.ramat-gan.muni.il/events/ramat-chen-veterans-club-lectures/",
    "img": "https://www.ramat-gan.muni.il/media/a0cdm5sr/220_342מובייל.jpg",
    "featured": false
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25193",
+   "title": "\"Творческая мастерская: \"Я так вижу",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "נוער (12-18)",
+    "ילדים (4-11)",
+    "צעירים (18-35)"
+   ],
+   "date": "2027-01-03",
+   "time": "",
+   "locName": "המרכז העירוני לעולים חדשים",
+   "address": "רחוב קריניצי 13",
+   "x": -1023.4,
+   "y": 939.8,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25193/",
+   "img": "https://www.ramat-gan.muni.il/media/merlp5sx/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
   },
   {
    "id": "muni-eventsrg-eventsweb-site-event-798",
@@ -808,28 +786,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsfirst-aid-course-for-youth",
-   "title": "Умения которые спасают жизнб",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2027-01-12",
-   "time": "",
-   "locName": "מרכז נהורה",
-   "address": "רחוב תרצה 19",
-   "x": 218.5,
-   "y": 88.8,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/first-aid-course-for-youth/",
-   "img": "https://www.ramat-gan.muni.il/media/2fobryff/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
    "id": "muni-eventsrg-eventsweb-site-event-129",
    "title": "מיינדפולנס",
    "cat": "community",
@@ -848,6 +804,28 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-129/",
    "img": "https://www.ramat-gan.muni.il/media/nicbpfpq/לאתר-מיינדפולנס-ברג_נובמבר-26_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsfirst-aid-course-for-youth",
+   "title": "Умения которые спасают жизнб",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-12",
+   "time": "",
+   "locName": "מרכז נהורה",
+   "address": "רחוב תרצה 19",
+   "x": 218.5,
+   "y": 88.8,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/first-aid-course-for-youth/",
+   "img": "https://www.ramat-gan.muni.il/media/2fobryff/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
