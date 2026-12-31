@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:11:38.408Z",
+ "updated": "2026-12-31T14:29:28.249Z",
  "source": "https://www.ramat-gan.muni.il/event-lobby",
  "events": [
   {
@@ -154,47 +154,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25055",
-   "title": "קפה שיר סיפור - הרצאה מזמרת",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "אזרחים ותיקים",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "מרכז קהילה ותרבות רמת יצחק",
-   "address": "רחוב שד' ירושלים 38",
-   "x": -381.2,
-   "y": 448.4,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25055/",
-   "img": "https://www.ramat-gan.muni.il/media/cqunrhvd/לאתר-הרצאה-מזמרת_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventslectures-for-age-60-and-over",
-   "title": "הרצאות במועדונים לוותיקים",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "אזרחים ותיקים",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "מועדון יחדיו",
-   "address": "שדרות הילד 8",
-   "x": -1320.1,
-   "y": 1631.6,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
-   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
-   "featured": false
-  },
-  {
    "id": "muni-eventsrg-eventsweb-site-event-563",
    "title": "סדנת נגרות פתוחה",
    "cat": "community",
@@ -214,29 +173,6 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-563/",
    "img": null,
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-1380",
-   "title": "מספר לסרט עם רון פוגל",
-   "cat": "culture",
-   "anim": "concert",
-   "muniCat": " סדנאות והרצאות",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "ספרייה מרכזית",
-   "address": "רחוב חיבת ציון 14",
-   "x": -467.6,
-   "y": 946,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1380/",
-   "img": "https://www.ramat-gan.muni.il/media/0aijgin0/לאתר-מספר-לסרט-חדש_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -349,26 +285,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsramat-chen-veterans-club-lectures",
-   "title": "מועדון רמת חן - הרצאות ינואר 2027",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "אזרחים ותיקים",
-   "audience": [
-    "הגיל השלישי (60+)"
-   ],
-   "date": "2027-01-03",
-   "time": "",
-   "locName": "מועדון ותיקי רמת חן",
-   "address": "רחוב אלוף דוד 142",
-   "x": -954.1,
-   "y": -1949,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/ramat-chen-veterans-club-lectures/",
-   "img": "https://www.ramat-gan.muni.il/media/a0cdm5sr/220_342מובייל.jpg",
-   "featured": false
-  },
-  {
    "id": "muni-eventsmbe-rg-eventsweb-site-event-25193",
    "title": "\"Творческая мастерская: \"Я так вижу",
    "cat": "community",
@@ -390,6 +306,26 @@
    "img": "https://www.ramat-gan.muni.il/media/merlp5sx/220_342מובייל.jpg",
    "featured": false,
    "free": true
+  },
+  {
+   "id": "muni-eventslectures-for-age-60-and-over",
+   "title": "הרצאות במועדונים לוותיקים",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "אזרחים ותיקים",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2027-01-03",
+   "time": "",
+   "locName": "עוזיאל - מועדון לאזרחים ותיקים",
+   "address": "רחוב עוזיאל 49",
+   "x": -339.9,
+   "y": 483.4,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/lectures-for-age-60-and-over/",
+   "img": "https://www.ramat-gan.muni.il/media/gycpvo0p/עמוד-הרצאות_1540-8032.jpg",
+   "featured": false
   },
   {
    "id": "muni-eventsrg-eventsweb-site-event-798",
@@ -500,6 +436,29 @@
    "free": true
   },
   {
+   "id": "muni-eventskindergarden-with-mom-and-dad-beit-lazarus",
+   "title": "גן עם אמאבא",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)",
+    "הגיל הרך (0-3)"
+   ],
+   "date": "2027-01-05",
+   "time": "",
+   "locName": "בית לזרוס",
+   "address": "רחוב איינשטיין 16",
+   "x": -52.2,
+   "y": -855,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/kindergarden-with-mom-and-dad-beit-lazarus/",
+   "img": "https://www.ramat-gan.muni.il/media/2cnjeuc5/התאמות-לאתר_גן-עם-אמא-אבא-2027_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsa-journey-to-single-motherhood",
    "title": "המסע לאימהות יחידנית",
    "cat": "community",
@@ -540,29 +499,6 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4914/",
    "img": "https://www.ramat-gan.muni.il/media/yvsngh0w/חדש-לאתר-שלישי-עסקי_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventskindergarden-with-mom-and-dad-beit-lazarus",
-   "title": "גן עם אמאבא",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)",
-    "הגיל הרך (0-3)"
-   ],
-   "date": "2027-01-05",
-   "time": "",
-   "locName": "בית לזרוס",
-   "address": "רחוב איינשטיין 16",
-   "x": -52.2,
-   "y": -855,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/kindergarden-with-mom-and-dad-beit-lazarus/",
-   "img": "https://www.ramat-gan.muni.il/media/2cnjeuc5/התאמות-לאתר_גן-עם-אמא-אבא-2027_342-220.jpg",
    "featured": false,
    "free": true
   },
@@ -830,6 +766,26 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventshot-wine-soap-and-tu-bishvat",
+   "title": "Мыло, глинтвейн и Ту би-Шват в Старом Яффо!",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "צעירים (18-35)"
+   ],
+   "date": "2027-01-12",
+   "time": "",
+   "locName": "",
+   "address": "רחוב מזל אריה 20 יפו",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/hot-wine-soap-and-tu-bishvat/",
+   "img": "https://www.ramat-gan.muni.il/media/30vbnihr/התאמות-סדנה-לטו-בשבט_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsrg-afternoon-2027",
    "title": "אחה\"צ ר\"גוע חודש ינואר",
    "cat": "community",
@@ -979,6 +935,27 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25055",
+   "title": "קפה שיר סיפור - הרצאה מזמרת",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "אזרחים ותיקים",
+   "audience": [
+    "הגיל השלישי (60+)"
+   ],
+   "date": "2027-01-14",
+   "time": "",
+   "locName": "מרכז קהילה ותרבות רמת יצחק",
+   "address": "רחוב שד' ירושלים 38",
+   "x": -381.2,
+   "y": 448.4,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25055/",
+   "img": "https://www.ramat-gan.muni.il/media/cqunrhvd/לאתר-הרצאה-מזמרת_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventsforest-medicine-workshops",
    "title": "סדנת רפואת יער",
    "cat": "community",
@@ -1044,6 +1021,28 @@
    "free": true
   },
   {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25390",
+   "title": "חנות השירים של קובובו",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "פעילויות לילדים ולגיל הרך",
+   "audience": [
+    "ילדים (4-11)",
+    "לכל המשפחה"
+   ],
+   "date": "2027-01-19",
+   "time": "",
+   "locName": "תיאטרון ראסל",
+   "address": "רחוב מנדל מתיתיהו 11",
+   "x": 607,
+   "y": -243.5,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25390/",
+   "img": "https://www.ramat-gan.muni.il/media/wormpegn/220_342-מובייל-נוסף.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
    "id": "muni-eventstribe-of-brothers-and-sisters",
    "title": "ט\"ו בשבט - שבט אחים ואחיות",
    "cat": "community",
@@ -1063,28 +1062,6 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/tribe-of-brothers-and-sisters/",
    "img": "https://www.ramat-gan.muni.il/media/emwmrncq/לאתר-יריד-טו-בשבט-לכל-המשפחה_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25390",
-   "title": "חנות השירים של קובובו",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "פעילויות לילדים ולגיל הרך",
-   "audience": [
-    "ילדים (4-11)",
-    "לכל המשפחה"
-   ],
-   "date": "2027-01-19",
-   "time": "",
-   "locName": "תיאטרון ראסל",
-   "address": "רחוב מנדל מתיתיהו 11",
-   "x": 607,
-   "y": -243.5,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25390/",
-   "img": "https://www.ramat-gan.muni.il/media/wormpegn/220_342-מובייל-נוסף.jpg",
    "featured": false,
    "free": true
   },
@@ -1133,6 +1110,27 @@
    "free": true
   },
   {
+   "id": "muni-eventstraining-groups-for-parents-of-teenagers-in-ramat-gan",
+   "title": "קבוצת הדרכה להורים לילדי כיתות ז'-ח'",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": " סדנאות והרצאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-20",
+   "time": "",
+   "locName": "שירות פסיכולוגי חינוכי התפתחותי ",
+   "address": "אצ\"ל 14, בניין 5 קומה 1",
+   "x": 547,
+   "y": -483,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/training-groups-for-parents-of-teenagers-in-ramat-gan/",
+   "img": "https://www.ramat-gan.muni.il/media/ucdds5od/התאמות-קבוצות-הורים-שפח8_342-220.jpg",
+   "featured": false
+  },
+  {
    "id": "muni-eventsrg-eventsweb-site-event-1137",
    "title": "נשים* יוצרות",
    "cat": "community",
@@ -1153,6 +1151,27 @@
    "img": "https://www.ramat-gan.muni.il/media/dsqlxfcu/גריד-לקהילה-הגאה_התאמה-לאתר_342-2209.jpg",
    "featured": false,
    "free": true
+  },
+  {
+   "id": "muni-eventstraining-groups-for-parents-of-children-in-ramat-gan",
+   "title": "קבוצת הדרכה להורים לילדי כיתות א'-ב'",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": " סדנאות והרצאות",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-22",
+   "time": "",
+   "locName": "שירות פסיכולוגי חינוכי התפתחותי ",
+   "address": "אצ\"ל 14, בניין 5 קומה 1",
+   "x": 547,
+   "y": -483,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/training-groups-for-parents-of-children-in-ramat-gan/",
+   "img": "https://www.ramat-gan.muni.il/media/sfin5zjy/התאמות-קבוצות-הורים-שפח7_342-220.jpg",
+   "featured": false
   },
   {
    "id": "muni-eventsrg-eventsweb-site-event-1462",
