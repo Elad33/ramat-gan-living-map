@@ -1,93 +1,7 @@
 {
- "updated": "2026-12-31T21:21:44.554Z",
+ "updated": "2027-01-01T06:45:45.012Z",
  "source": "https://www.ramat-gan.muni.il/event-lobby",
  "events": [
-  {
-   "id": "muni-eventsnew-years-eve-2026-at-the-bursa-complex",
-   "title": "סילבסטר ב\"שר המשקאות\"",
-   "cat": "sport",
-   "anim": "sport",
-   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "שר המשקאות",
-   "address": "רחוב תובל 20",
-   "x": -2212.6,
-   "y": 1835.1,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/new-years-eve-2026-at-the-bursa-complex/",
-   "img": "https://www.ramat-gan.muni.il/media/0arn2o2b/poster-sara_mobile-b.png",
-   "featured": true
-  },
-  {
-   "id": "muni-eventsopening-2027-bazoya-beer-tapas",
-   "title": "חגיגת סילבסטר בזויה ביר טאפס",
-   "cat": "sport",
-   "anim": "sport",
-   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "Zoya Beer Taps",
-   "address": "ז'בוטינסקי 1",
-   "x": -2519.4,
-   "y": 1360,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/opening-2027-bazoya-beer-tapas/",
-   "img": "https://www.ramat-gan.muni.il/media/uq5pfobw/poster-zoya_mobile-b.png",
-   "featured": true
-  },
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25589",
-   "title": "מסיבת סילבסטר",
-   "cat": "sport",
-   "anim": "sport",
-   "muniCat": "תיאטרון אמנות מוזיקה וספורט",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "בר ה- Rooftop",
-   "address": "רחוב קריניצי 1 - על גג מלון הרוקסון",
-   "x": -1010.4,
-   "y": 975.7,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25589/",
-   "img": "https://www.ramat-gan.muni.il/media/e3ofoqel/220_342-מובייל-נוסף.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsrg-eventsweb-site-event-4724",
-   "title": "דראג בר\"ג",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "locName": "פאב הספסל",
-   "address": "רחוב ביאליק 26",
-   "x": -1110.6,
-   "y": 1166.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-4724/",
-   "img": "https://www.ramat-gan.muni.il/media/324abfkb/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
   {
    "id": "muni-eventsshabat-kehila-020127",
    "title": "שבת משפחה קהילה",
@@ -107,6 +21,29 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/shabat-kehila-020127/",
    "img": null,
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsmbe-rg-eventsweb-site-event-25193",
+   "title": "\"Творческая мастерская: \"Я так вижу",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "עליה וקליטה",
+   "audience": [
+    "נוער (12-18)",
+    "ילדים (4-11)",
+    "צעירים (18-35)"
+   ],
+   "date": "2027-01-03",
+   "time": "",
+   "locName": "המרכז העירוני לעולים חדשים",
+   "address": "רחוב קריניצי 13",
+   "x": -1023.4,
+   "y": 939.8,
+   "approx": true,
+   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25193/",
+   "img": "https://www.ramat-gan.muni.il/media/merlp5sx/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -172,29 +109,6 @@
    "approx": true,
    "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-1438/",
    "img": "https://www.ramat-gan.muni.il/media/jzmbfrja/220_342מובייל.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
-   "id": "muni-eventsmbe-rg-eventsweb-site-event-25193",
-   "title": "\"Творческая мастерская: \"Я так вижу",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "עליה וקליטה",
-   "audience": [
-    "נוער (12-18)",
-    "ילדים (4-11)",
-    "צעירים (18-35)"
-   ],
-   "date": "2027-01-03",
-   "time": "",
-   "locName": "המרכז העירוני לעולים חדשים",
-   "address": "רחוב קריניצי 13",
-   "x": -1023.4,
-   "y": 939.8,
-   "approx": true,
-   "link": "https://www.ramat-gan.muni.il/events/mbe-rg-events/web-site-event-25193/",
-   "img": "https://www.ramat-gan.muni.il/media/merlp5sx/220_342מובייל.jpg",
    "featured": false,
    "free": true
   },
@@ -324,6 +238,27 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/maternity-club/",
    "img": "https://www.ramat-gan.muni.il/media/gxqbx3fc/התאמה-לאתר-מועדון-יולדות-החל-מ-1910_342-220.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-695",
+   "title": "קבוצת שחייה",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-05",
+   "time": "",
+   "locName": "רחבי העיר",
+   "address": "",
+   "x": null,
+   "y": null,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-695/",
+   "img": "https://www.ramat-gan.muni.il/media/wlykjlvg/גריד-לקהילה-הגאה_התאמה-לאתר_342-2203.jpg",
    "featured": false,
    "free": true
   },
@@ -657,28 +592,6 @@
    "free": true
   },
   {
-   "id": "muni-eventsrg-eventsweb-site-event-129",
-   "title": "מיינדפולנס",
-   "cat": "community",
-   "anim": "community",
-   "muniCat": "הקהילה הגאה",
-   "audience": [
-    "צעירים (18-35)",
-    "מבוגרים (60- 35)"
-   ],
-   "date": "2027-01-12",
-   "time": "",
-   "locName": "המרכז הגאה",
-   "address": "רחוב ביאליק 42",
-   "x": -1146.3,
-   "y": 1361.2,
-   "approx": false,
-   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-129/",
-   "img": "https://www.ramat-gan.muni.il/media/nicbpfpq/לאתר-מיינדפולנס-ברג_נובמבר-26_342-220.jpg",
-   "featured": false,
-   "free": true
-  },
-  {
    "id": "muni-eventsmbe-rg-eventshot-wine-soap-and-tu-bishvat",
    "title": "Мыло, глинтвейн и Ту би-Шват в Старом Яффо!",
    "cat": "community",
@@ -717,6 +630,28 @@
    "approx": false,
    "link": "https://www.ramat-gan.muni.il/events/first-aid-course-for-youth/",
    "img": "https://www.ramat-gan.muni.il/media/2fobryff/220_342מובייל.jpg",
+   "featured": false,
+   "free": true
+  },
+  {
+   "id": "muni-eventsrg-eventsweb-site-event-129",
+   "title": "מיינדפולנס",
+   "cat": "community",
+   "anim": "community",
+   "muniCat": "הקהילה הגאה",
+   "audience": [
+    "צעירים (18-35)",
+    "מבוגרים (60- 35)"
+   ],
+   "date": "2027-01-12",
+   "time": "",
+   "locName": "המרכז הגאה",
+   "address": "רחוב ביאליק 42",
+   "x": -1146.3,
+   "y": 1361.2,
+   "approx": false,
+   "link": "https://www.ramat-gan.muni.il/events/rg-events/web-site-event-129/",
+   "img": "https://www.ramat-gan.muni.il/media/nicbpfpq/לאתר-מיינדפולנס-ברג_נובמבר-26_342-220.jpg",
    "featured": false,
    "free": true
   },
